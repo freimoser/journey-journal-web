@@ -6,7 +6,7 @@
 <meta name="msvalidate.01" content="E1F30DEB311AAF5458907DB431B481AC" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journey Journal – Dein privates Transformations-Tagebuch</title>
-<meta name="description" content="Dokumentiere deine Körper-Transformation mit täglichen Foto- und Video-Check-ins – gesichert in deinem eigenen Google Drive, nie in der Handy-Galerie.">
+<meta name="description" content="Journey Journal ist eine Android-App für tägliche Foto- und Video-Check-ins beim Abnehmen. Gesichert in deinem eigenen Google Drive, nie in der Galerie.">
 <link rel="icon" href="assets/favicon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#fbf9f8">
@@ -15,7 +15,7 @@
 <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://freimoser.github.io/journey-journal-web/">
 <meta property="og:title" content="Journey Journal – Dein privates Transformations-Tagebuch">
-<meta property="og:description" content="Foto- und Video-Check-ins für deine Körper-Transformation – automatisch gesichert in deinem eigenen Google Drive. Kommt bald für Android.">
+<meta property="og:description" content="Foto- und Video-Check-ins für deine Körper-Transformation, automatisch gesichert in deinem eigenen Google Drive. Kommt bald für Android.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://freimoser.github.io/journey-journal-web/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -29,15 +29,16 @@
   "name": "Journey Journal",
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
-  "description": "Privates Transformations-Tagebuch: Foto- und Video-Check-ins, gesichert im eigenen Google Drive.",
-  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
+  "description": "Privates Transformations-Tagebuch: Foto- und Video-Check-ins, gesichert im eigenen Google Drive. Noch nicht veröffentlicht, kommt bald für Android.",
+  "url": "https://freimoser.github.io/journey-journal-web/",
+  "publisher": {"@id": "https://freimoser.github.io/journey-journal-web/#org"}
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Organization", "@id": "https://freimoser.github.io/journey-journal-web/#org", "name": "Journey Journal", "url": "https://freimoser.github.io/journey-journal-web/", "logo": "https://freimoser.github.io/journey-journal-web/assets/logo.png", "email": "kontakt@freimoser.de"},
+    {"@type": "Organization", "@id": "https://freimoser.github.io/journey-journal-web/#org", "name": "Journey Journal", "url": "https://freimoser.github.io/journey-journal-web/", "logo": {"@type": "ImageObject", "url": "https://freimoser.github.io/journey-journal-web/assets/logo.png", "width": 256, "height": 256}, "email": "kontakt@freimoser.de", "description": "Android-App und Ratgeber zum Dokumentieren einer Körper-Transformation mit Foto- und Video-Check-ins, gesichert im eigenen Google Drive."},
     {"@type": "WebSite", "@id": "https://freimoser.github.io/journey-journal-web/#website", "url": "https://freimoser.github.io/journey-journal-web/", "name": "Journey Journal", "inLanguage": "de", "publisher": {"@id": "https://freimoser.github.io/journey-journal-web/#org"}}
   ]
 }
@@ -76,7 +77,7 @@
     font-weight: 600; text-decoration: none; }
   footer a { color: inherit; }
   .topnav { display: flex; gap: 18px; margin-left: auto; font-size: 15px; font-weight: 500; }
-  .topnav a { color: var(--ink-soft); text-decoration: none; }
+  .topnav a { color: var(--ink-soft); text-decoration: none; white-space: nowrap; display: inline-block; padding: 12px 0; }
   .topnav a:hover { color: var(--primary); }
   @media (max-width: 480px) { .topnav { gap: 12px; font-size: 14px; } }
 
@@ -84,7 +85,11 @@
     color: var(--ink); line-height: 1.6; }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
   header { padding: 20px 0; }
-  header .wrap { display: flex; align-items: center; gap: 12px; }
+  header .wrap { display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; row-gap: 4px; }
+  header strong { white-space: nowrap; }
+  .hero .soon { display: block; margin-top: 14px; font-size: 14px; color: var(--ink-soft); }
+  .ratgeber .more { padding: 10px 0; }
+  footer a { display: inline-block; padding: 13px 4px; }
   header img { width: 40px; height: 40px; border-radius: 12px; }
   header strong { font-size: 18px; font-weight: 600; }
   .hero { text-align: center; padding: 64px 0 40px; }
@@ -145,11 +150,13 @@
   <section class="hero">
     <span class="badge">🔒 Deine Daten. Dein Google Drive.</span>
     <h1>Deine Transformation.<br><em>Dein</em> Tagebuch.</h1>
-    <p>Dokumentiere deine Körper-Transformation mit täglichen Foto- und
-      Video-Check-ins – konsistent aufgenommen dank Vorlagen und
-      Ausrichtungshilfe, automatisch gesichert in deinem eigenen Google Drive.
-      Nie in der Handy-Galerie, nie auf fremden Servern.</p>
-    <span class="cta" style="cursor:default">🌱 Kommt bald für Android</span>
+    <p>Journey Journal ist eine Android-App, mit der du deine Körper-Transformation
+      festhältst: beim Abnehmen, beim Muskelaufbau oder bei Haut und Haaren. Sie erinnert
+      dich an tägliche Foto- und Video-Check-ins, hilft mit Vorlagen und Ausrichtungshilfe
+      beim immer gleichen Bild und sichert alles automatisch in deinem eigenen Google Drive.
+      Die Aufnahmen landen nie in der Handy-Galerie und auf keinem Server von uns.</p>
+    <a class="cta" href="mailto:kontakt@freimoser.de?subject=Bescheid%20geben%3A%20App-Start&amp;body=Bitte%20sag%20mir%20Bescheid%2C%20wenn%20die%20App%20im%20Play%20Store%20ist.">🌱 Sag mir Bescheid, wenn sie da ist</a>
+    <span class="soon">Kommt bald für Android. Eine kurze Mail genügt, wir melden uns einmal zum Start.</span>
   </section>
 
   <section class="shots" aria-label="App-Screenshots">
@@ -165,7 +172,7 @@
       <div class="feature">
         <div class="icon">🔔</div>
         <h3>Erinnert dich zuverlässig</h3>
-        <p>Jeden Abend eine sanfte Erinnerung. Ein Tipp – und die Kamera ist
+        <p>Jeden Abend eine sanfte Erinnerung. Ein Tipp, und die Kamera ist
           offen, mit der richtigen Vorlage.</p>
       </div>
       <div class="feature">
@@ -178,7 +185,7 @@
         <div class="icon">☁️</div>
         <h3>Backup in DEINEM Drive</h3>
         <p>Jede Aufnahme landet automatisch strukturiert in deinem eigenen
-          Google Drive – Ordner pro Check-in-Typ und Monat.</p>
+          Google Drive, mit einem Ordner pro Check-in-Typ und Monat.</p>
       </div>
       <div class="feature">
         <div class="icon">🙈</div>
@@ -190,13 +197,13 @@
         <div class="icon">💡</div>
         <h3>Vorlagen-Bibliothek</h3>
         <p>Kuratierte Video-Vorlagen zum Nachmachen: Selfie, 3-Winkel-Shoot,
-          Video-Statement, Waage – mit Anleitung und empfohlenem Rhythmus.</p>
+          Video-Statement, Waage, jeweils mit Anleitung und empfohlenem Rhythmus.</p>
       </div>
       <div class="feature">
         <div class="icon">🌱</div>
         <h3><a href="ratgeber/warum-du-nach-2-wochen-keinen-unterschied-siehst.html">Ehrlicher Fortschritt</a></h3>
-        <p>Sichtbare Veränderung braucht 3–4 Wochen. Die App sagt dir das
-          ehrlich – statt dich mit Tages-Rauschen zu demotivieren.</p>
+        <p>Sichtbare Veränderung braucht 3 bis 4 Wochen. Die App sagt dir das
+          ehrlich, statt dich mit Tages-Rauschen zu demotivieren.</p>
       </div>
     </div>
   </section>
@@ -206,9 +213,9 @@
     <ul>
       <li><a class="item" href="ratgeber/bauchumfang-taille-groesse-verhaeltnis-rechner.html"><strong>Bauchumfang-Rechner</strong><span>Taille durch Größe teilen, Ergebnis nach NICE-Leitlinie einordnen. Rechnet nur in deinem Browser.</span></a></li>
       <li><a class="item" href="ratgeber/vorher-nachher-bilder-abnehmen.html"><strong>Vorher-Nachher-Bilder ehrlich vergleichen</strong><span>Woran du gestellte Bilder erkennst und wie deine eigene Gegenüberstellung fair wird.</span></a></li>
-      <li><a class="item" href="ratgeber/wie-viel-abnehmen-in-3-monaten.html"><strong>Wie viel abnehmen in 3 Monaten?</strong><span>6–12 kg sind realistisch – die Rechnung dahinter, warum Woche 1 täuscht und was 5 % bedeuten.</span></a></li>
-      <li><a class="item" href="ratgeber/plateau-beim-abnehmen.html"><strong>Plateau beim Abnehmen</strong><span>Warum die Waage stehen bleibt, was der Körper dabei tut – und 6 Schritte, die es lösen.</span></a></li>
-      <li><a class="item" href="ratgeber/wann-sieht-man-erfolge-beim-abnehmen.html"><strong>Wann sieht man Erfolge beim Abnehmen?</strong><span>Die realistische Zeitleiste von Woche 1 bis 12 – mit Zahlen aus Studien.</span></a></li>
+      <li><a class="item" href="ratgeber/wie-viel-abnehmen-in-3-monaten.html"><strong>Wie viel abnehmen in 3 Monaten?</strong><span>6 bis 12 kg sind realistisch. Die Rechnung dahinter, warum Woche 1 täuscht und was 5 % bedeuten.</span></a></li>
+      <li><a class="item" href="ratgeber/plateau-beim-abnehmen.html"><strong>Plateau beim Abnehmen</strong><span>Warum die Waage stehen bleibt, was der Körper dabei tut und 6 Schritte, die es lösen.</span></a></li>
+      <li><a class="item" href="ratgeber/wann-sieht-man-erfolge-beim-abnehmen.html"><strong>Wann sieht man Erfolge beim Abnehmen?</strong><span>Die realistische Zeitleiste von Woche 1 bis 12, mit Zahlen aus Studien.</span></a></li>
       <li><a class="item" href="ratgeber/progress-fotos-richtig-machen.html"><strong>Progress-Fotos richtig machen</strong><span>Die 7 Regeln für Bilder, die du nach 12 Monaten noch fair vergleichen kannst.</span></a></li>
     </ul>
     <a class="more" href="ratgeber/progress-fotos-der-komplette-guide.html">Zum kompletten Progress-Foto-Guide →</a> &nbsp;·&nbsp; <a class="more" href="ratgeber/">Alle Artikel →</a>
@@ -221,7 +228,7 @@
       (<code>drive.file</code>-Zugriff: die App sieht nur Dateien, die sie
       selbst angelegt hat). Kein eigener Server, kein Zwischenspeichern,
       kein Zugriff durch andere.</p>
-    <a class="cta secondary" href="mailto:kontakt@freimoser.de">Kontakt</a>
+    <a class="cta secondary" href="kontakt.html">Kontakt</a>
   </section>
 </main>
 
