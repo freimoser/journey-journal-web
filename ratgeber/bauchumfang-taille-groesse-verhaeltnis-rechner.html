@@ -8,6 +8,7 @@
 <title>Bauchumfang-Rechner: Taille zu Größe (WHtR) und Richtwerte</title>
 <meta name="description" content="Rechne dein Verhältnis Taille zu Größe aus und lies die Richtwerte für den Bauchumfang bei Frauen und Männern nach WHO und NICE. Mit Messstelle.">
 <link rel="canonical" href="https://freimoser.github.io/journey-journal-web/ratgeber/bauchumfang-taille-groesse-verhaeltnis-rechner.html">
+<link rel="alternate" type="text/markdown" href="bauchumfang-taille-groesse-verhaeltnis-rechner.md" title="Markdown-Fassung">
 <meta property="og:title" content="Bauchumfang-Rechner: Taille zu Größe (WHtR) und Richtwerte für Frauen und Männer">
 <meta property="og:description" content="Rechne dein Verhältnis Taille zu Größe aus und lies die Richtwerte für den Bauchumfang bei Frauen und Männern nach WHO und NICE. Mit Messstelle.">
 <meta property="og:type" content="article">
@@ -43,8 +44,8 @@
 <h2 id="calc-h">Rechner: Taille zu Größe</h2>
 <form id="whtr" novalidate>
 <div class="calc-row">
-<label>Taillenumfang <span class="calc-in"><input id="whtr-waist" type="text" inputmode="decimal" autocomplete="off" required> cm</span></label>
-<label>Körpergröße <span class="calc-in"><input id="whtr-height" type="text" inputmode="decimal" autocomplete="off" required> cm</span></label>
+<label for="whtr-waist">Taillenumfang <span class="calc-in"><input id="whtr-waist" type="text" inputmode="decimal" autocomplete="off" required> cm</span></label>
+<label for="whtr-height">Körpergröße <span class="calc-in"><input id="whtr-height" type="text" inputmode="decimal" autocomplete="off" required> cm</span></label>
 </div>
 <fieldset class="calc-sex"><legend>Richtwerte für den Bauchumfang zeigen für</legend>
 <label><input type="radio" name="whtr-sex" value="f"> Frauen</label>
@@ -53,6 +54,7 @@
 </fieldset>
 <button type="submit">Verhältnis berechnen</button>
 </form>
+<noscript><p class="calc-note">Der Rechner braucht JavaScript. Die Richtwerte stehen im Artikel unten.</p></noscript>
 <div id="whtr-out" class="calc-out" aria-live="polite" hidden></div>
 <p class="calc-note">Die Rechnung läuft nur in deinem Browser, es wird nichts gespeichert oder gesendet. Die Stufen gelten nicht in der Schwangerschaft und laut NHS nicht bei einem BMI über 35. Sie ersetzen keine ärztliche Einschätzung.</p>
 </section>
@@ -133,12 +135,13 @@
 <aside class="cta">
 <p class="soon">Kommt bald für Android</p>
 <h3>Deine Zentimeter notierst du. Die Fotos dazu hält Journey Journal fest.</h3>
-<p>Rahmen und Silhouette sorgen dafür, dass jedes Foto gleich aufgenommen ist und sich mit deinem Startbild vergleichen lässt. Jede Aufnahme wird automatisch in deinem eigenen Google Drive gesichert und erscheint weder in der Galerie noch auf fremden Servern.</p>
+<p>Rahmen und Silhouette sorgen dafür, dass jedes Foto gleich aufgenommen ist und sich mit deinem Startbild vergleichen lässt. Jede Aufnahme wird automatisch in deinem eigenen Google Drive gesichert und erscheint weder in der Galerie noch auf einem Server von uns.</p>
 <a href="mailto:kontakt@freimoser.de?subject=Bescheid%20geben%3A%20App-Start&amp;body=Bitte%20sag%20mir%20Bescheid%2C%20wenn%20die%20App%20im%20Play%20Store%20ist.">Sag mir Bescheid, wenn die App da ist</a> <a class="more" href="../">Mehr über die App →</a>
+<p class="note">Die Mail geht an kontakt@freimoser.de. Wir melden uns einmal zum Start und löschen die Adresse danach.</p>
 </aside>
 <section class="sources"><h2>Quellen</h2><ol><li><a href="https://www.who.int/publications/i/item/9789241501491" rel="noopener" target="_blank">WHO (2011): Waist circumference and waist-hip ratio. Report of a WHO Expert Consultation, Geneva, 8-11 December 2008</a> · Messstelle Rippe/Beckenkamm, Schwellen über 80/88 cm (Frauen) und über 94/102 cm (Männer), IDF-Werte nach Herkunft, Hinweis zur Nabelhöhe</li><li><a href="https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity" rel="noopener" target="_blank">NICE (2025): Overweight and obesity management (NG246), Abschnitt Identifying and assessing overweight, obesity and central adiposity</a> · Verhältnis Taille zu Größe: Stufen 0,4 bis 0,49, 0,5 bis 0,59 und ab 0,6, Taille unter halber Körpergröße, Messanleitung, Kinder ab 5 Jahren (Empfehlungen von 2022)</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/22106927/" rel="noopener" target="_blank">Ashwell M., Gunn P., Gibson S. (2012): Waist-to-height ratio is a better screening tool than waist circumference and BMI for adult cardiometabolic risk factors: systematic review and meta-analysis. Obesity Reviews 13(3)</a> · 31 Studien, mehr als 300.000 Erwachsene, Verhältnis Taille zu Größe besser als Bauchumfang und BMI</li><li><a href="https://pubmed.ncbi.nlm.nih.gov/17956544/" rel="noopener" target="_blank">Ross R. et al. (2008): Does the relationship between waist circumference, morbidity and mortality depend on measurement protocol for waist circumference? Obesity Reviews 9(4)</a> · Übersicht über 120 Studien: Messstelle verändert den Zusammenhang mit dem Krankheitsrisiko kaum</li><li><a href="https://www.nhs.uk/health-assessment-tools/calculate-your-waist-to-height-ratio" rel="noopener" target="_blank">NHS: Calculate your waist to height ratio</a> · Ausschlüsse: unter 5 Jahren, Schwangerschaft, Essstörung, Wachstumsstörung, BMI über 35 bei Erwachsenen</li></ol></section>
 <section class="related"><h2>Weiterlesen</h2><ul><li><a href="koerperumfang-messen-massband-richtig-anlegen.html">Körperumfang messen: So legst du das Maßband richtig an (Bauch, Hüfte, Oberschenkel, Arm, Brust)</a></li><li><a href="fortschritt-messen-waage-massband-fotos-video.html">Fortschritt beim Abnehmen messen: Waage, Maßband, Fotos oder Video?</a></li><li><a href="gewicht-schwankt-taeglich.html">Dein Gewicht schwankt täglich um 2 Kilo: Das steckt dahinter</a></li></ul></section>
-<aside class="author"><img src="../assets/logo.png" width="44" height="44" alt=""><div><strong>Serdar Freimoser · Redaktion Journey Journal</strong><span>Verantwortet die Inhalte von Journey Journal und ist kein Arzt. Die App entsteht aus der langen Abnehmreise von Thomas Freimoser, der jede Methode aus dem Ratgeber selbst nutzt. Zahlen tragen eine Quelle oder sind als Faustregel gekennzeichnet, Artikel ein Prüfdatum. <a href="../ueber-uns.html#autor">Über den Autor</a> · <a href="../kontakt.html">Fehler melden</a></span></div></aside>
+<aside class="author"><img src="../assets/logo.png" width="44" height="44" alt=""><div><strong>Serdar Freimoser · Redaktion Journey Journal</strong><span>Verantwortet die Inhalte von Journey Journal und ist kein Arzt. Die App entsteht aus der langen Abnehmreise von Thomas Freimoser, der die Foto- und Messroutinen aus dem Ratgeber selbst nutzt. Zahlen tragen eine Quelle oder sind als Faustregel gekennzeichnet, Artikel ein Prüfdatum. <a href="../ueber-uns.html#autor">Über den Autor</a> · <a href="../kontakt.html">Fehler melden</a></span></div></aside>
 <p class="disclaimer">Dieser Artikel ersetzt keine ärztliche Beratung. Bei einer größeren Gewichtsreduktion ist eine medizinische Begleitung sinnvoll.</p>
 <p class="meta">Veröffentlicht: 05.11.2026 · Aktualisiert und geprüft: 05.11.2026</p>
 </article>

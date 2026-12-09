@@ -46,4 +46,5 @@ figure.hero{margin:0 0 28px}figure.hero img{display:block;width:100%;height:auto
 .calc-note{font-size:14px;color:var(--ink-soft);margin:12px 0 0}
 /* Tabellen mit langen Wörtern sprengten am Handy die Seitenbreite: dort trennen und notfalls in der Tabelle scrollen */
 @media(max-width:600px){table{display:block;overflow-x:auto;font-size:14px;hyphens:auto;-webkit-hyphens:auto}}
-figure.diagram{margin:20px 0 24px}figure.diagram img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--outline);background:var(--surface)}figure.diagram figcaption{font-size:14px;color:var(--ink-soft);margin-top:8px}
+figure.diagram{margin:20px 0 24px}figure.diagram picture,figure.diagram img{display:block;width:100%;height:auto;border-radius:20px;border:1px solid var(--outline);background:var(--surface)}figure.diagram figcaption{font-size:14px;color:var(--ink-soft);margin-top:8px}
+.cta .note{font-size:14px;color:var(--ink-soft);margin-top:12px}

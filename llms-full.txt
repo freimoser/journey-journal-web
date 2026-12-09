@@ -6,9 +6,9 @@ Quelle: https://freimoser.github.io/journey-journal-web/ratgeber/ · Sprache: De
 ## Abnehmen im Gesicht: Ab wann man es sieht und warum es gezielt nicht geht
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/abnehmen-im-gesicht-wann-sieht-man-es.html
-Veröffentlicht: 2026-11-05 · Aktualisiert: 2026-11-05
+Veröffentlicht: 2026-11-05 · Aktualisiert: 2026-12-09
 
-Oft kommt der erste Kommentar zum Gesicht: „Du siehst schmaler aus.“ Dafür gibt es eine messbare Schwelle. Laut einer Studie von Re und Rule (2016) bemerken andere eine Veränderung im Gesicht ab etwa 1,3 BMI-Punkten, bei 1,75 m Körpergröße sind das rund 4 Kilo. Gezielt nur im Gesicht abnehmen kannst du allerdings nicht. Dazu kommt, warum dein Gesicht von Tag zu Tag anders aussieht und wie du den Verlauf mit einem täglichen Selfie fair festhältst.
+Andere bemerken eine Veränderung im Gesicht laut einer Studie von Re und Rule (2016) ab etwa 1,3 BMI-Punkten, bei 1,75 m Körpergröße sind das rund 4 Kilo. Gezielt nur im Gesicht abnehmen kannst du allerdings nicht. Oft ist „Du siehst schmaler aus“ der erste Kommentar, den du zu deiner Veränderung hörst. Außerdem liest du hier, warum dein Gesicht von Tag zu Tag anders aussieht und wie du den Verlauf mit einem täglichen Selfie fair festhältst.
 
 **Kurz gesagt**
 - Andere bemerken eine Veränderung im Gesicht ab etwa 1,3 BMI-Punkten (Re und Rule, 2016). Bei 1,75 m Körpergröße sind das rund 4 Kilo.
@@ -131,6 +131,8 @@ Für diese Zahl brauchst du nur ein Maßband und deine Körpergröße. Der Rechn
 - NICE ordnet so ein: 0,4 bis 0,49 ohne erhöhtes Risiko, 0,5 bis 0,59 erhöhtes Risiko, ab 0,6 weiter erhöhtes Risiko. Das gilt für Erwachsene mit einem BMI unter 35, für beide Geschlechter und jede Herkunft.
 - Für den Bauchumfang allein nennt der WHO-Expertenbericht bei Frauen ab mehr als 80 cm ein erhöhtes und ab mehr als 88 cm ein deutlich erhöhtes Risiko. Bei Männern liegen die Schwellen bei 94 und 102 cm.
 - Für deinen eigenen Verlauf zählt vor allem, dass du immer an derselben Stelle misst. Die Taille zeigt Veränderungen am Bauchfett direkter als die Waage, die jedes Gramm Wasser mitzählt.
+
+*Rechner: Taille zu Größe (auf der Seite). Der Rechner braucht JavaScript. Die Richtwerte stehen im Artikel unten.*
 
 ### Verhältnis Taille zu Größe berechnen
 
@@ -425,9 +427,9 @@ Quellen:
 ## Dein Gewicht schwankt täglich um 2 Kilo: Das steckt dahinter
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/gewicht-schwankt-taeglich.html
-Veröffentlicht: 2026-08-26 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-08-26 · Aktualisiert: 2026-12-09
 
-Gestern 91,2 Kilo, heute 92,9, morgen 90,8: Du machst nichts falsch. Hinter solchen Sprüngen steckt fast immer Wasser, kein Fett. Glykogen wird mit mindestens der dreifachen Menge Wasser gespeichert (Fernández-Elías 2015), und Salz, Verdauung, Training, Zyklus und Uhrzeit verschieben die Zahl zusätzlich. Morgens unter gleichen Bedingungen gemessen schwankt das Gewicht von Tag zu Tag im Schnitt um etwa ein halbes Kilo (Cheuvront 2004, gemessen bei aktiven Männern); zwischen Abend und Morgen oder nach einem salzigen Essen sind als Erfahrungswert auch ein bis zwei Kilo möglich. Keine der sechs Ursachen hat mit Fettabbau zu tun. Wie oft du überhaupt auf die Waage solltest, klärt ein eigener Artikel mit Studienlage (https://freimoser.github.io/journey-journal-web/ratgeber/wie-oft-wiegen-beim-abnehmen.html).
+Dein Gewicht springt von Tag zu Tag fast immer wegen Wasser, nicht wegen Fett. Morgens unter gleichen Bedingungen gemessen schwankt es im Schnitt um etwa ein halbes Kilo (Cheuvront 2004, gemessen bei aktiven Männern); zwischen Abend und Morgen oder nach einem salzigen Essen sind als Erfahrungswert auch ein bis zwei Kilo möglich. Glykogen wird mit mindestens der dreifachen Menge Wasser gespeichert (Fernández-Elías 2015), und Salz, Verdauung, Training, Zyklus und Uhrzeit verschieben die Zahl zusätzlich. Gestern 91,2 Kilo, heute 92,9, morgen 90,8: Du machst nichts falsch, keine der sechs Ursachen hat mit Fettabbau zu tun. Wie oft du überhaupt auf die Waage solltest, klärt ein eigener Artikel mit Studienlage (https://freimoser.github.io/journey-journal-web/ratgeber/wie-oft-wiegen-beim-abnehmen.html).
 
 **Kurz gesagt**
 - Morgens gemessen schwankt das Gewicht von Tag zu Tag im Schnitt um etwa ein halbes Kilo (Cheuvront 2004), Sprünge von 1 bis 2 kg sind als Erfahrungswert normal. Das ist fast vollständig Wasser, Glykogen und Darminhalt, kein Fett.
@@ -824,9 +826,9 @@ Quellen:
 ## Plateau beim Abnehmen: Warum die Waage stehen bleibt und was wirklich hilft
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/plateau-beim-abnehmen.html
-Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-09
 
-Sechs Wochen lief alles, und jetzt zeigt die Waage seit zehn Tagen dieselbe Zahl. Meist steckt eines von zwei Dingen dahinter: Rauschen aus Wasser und Verdauung, das nur wie Stillstand aussieht, oder eine normale Anpassung des Körpers. Ein leichterer Körper braucht weniger Energie, nach der Faustregel von Hall und Kollegen (2011) rund 24 Kilokalorien am Tag pro verlorenem Kilo, und der Appetit steigt pro verlorenem Kilo um etwa 100 Kilokalorien am Tag (Polidori 2016). Nach Woche zwei ist das Plateau die zweite Phase, in der viele aufgeben. Beides lässt sich prüfen und meistens lösen.
+Wenn die Waage nach Wochen des Abnehmens stehen bleibt, steckt meist eines von zwei Dingen dahinter: Rauschen aus Wasser und Verdauung, das nur wie Stillstand aussieht, oder eine normale Anpassung des Körpers. Ein leichterer Körper braucht weniger Energie, nach der Faustregel von Hall und Kollegen (2011) rund 24 Kilokalorien am Tag pro verlorenem Kilo, und der Appetit steigt pro verlorenem Kilo um etwa 100 Kilokalorien am Tag (Polidori 2016). Beides lässt sich prüfen und meistens lösen, auch ohne noch weniger zu essen.
 
 **Kurz gesagt**
 - Erst prüfen, ob es überhaupt ein Plateau ist: Unter drei Wochen mit gleichem Wochendurchschnitt (Faustregel) ist es meist Wasser, Zyklus oder Muskelaufbau, kein echter Stillstand.
@@ -842,6 +844,8 @@ Die meisten „Plateaus“ sind keine. Die Waage schwankt von Tag zu Tag, morgen
 Als Faustregel sprechen wir erst von einem Plateau, wenn der Sieben-Tage-Durchschnitt (https://freimoser.github.io/journey-journal-web/ratgeber/wie-oft-wiegen-beim-abnehmen.html) drei Wochen lang gleich bleibt; eine feste Definition aus Studien gibt es dafür nicht. Zwei Wochen sind meist noch Rauschen. Der Zyklus kann Wasser einlagern: Kanellakis und Kollegen (2023) haben 42 Frauen über einen Zyklus zweimal pro Woche gewogen, und während der Menstruation lag das Gewicht im Schnitt etwa ein halbes Kilo höher, fast vollständig durch Wasser.
 
 Zweiter Check: Trainierst du? Wer Krafttraining macht, baut Muskeln auf, während Fett verschwindet. Die Waage sieht nur die Summe, und die ist null. Das Maßband sieht die Form, zum Beispiel minus zwei Zentimeter am Bauch. Richtig gemessen (https://freimoser.github.io/journey-journal-web/ratgeber/koerperumfang-messen-massband-richtig-anlegen.html) zeigt es Fortschritt, wo die Waage schweigt. Dasselbe gilt für vergleichbare Fotos (https://freimoser.github.io/journey-journal-web/ratgeber/progress-fotos-der-komplette-guide.html): Wer beides hat, erkennt ein Schein-Plateau sofort.
+
+Steht dein Gewicht über Monate, obwohl du sicher weniger isst, oder kommen Müdigkeit, Frieren oder trockene Haut dazu, lass das ärztlich abklären. Eine Schilddrüsenunterfunktion kann laut NHS zu Gewichtszunahme führen und lässt sich mit einem Bluttest prüfen. Nimmst du Medikamente, auch zum Abnehmen, frag in der Praxis, ob sie dein Gewicht beeinflussen.
 
 
 ### Warum echte Plateaus entstehen
@@ -871,7 +875,7 @@ Geh sie in dieser Reihenfolge durch. Die ersten betreffen die häufigsten Ursach
 
 #### 1. Zwei Wochen ehrlich messen statt schätzen
 
-Nicht für immer, nur zur Überprüfung: Portionen wiegen, Getränke und Snacks mitzählen, Öl und Nüsse nicht vergessen. Viele finden dabei als Erfahrungswert 200 bis 400 Kilokalorien am Tag, die sich eingeschlichen haben; eine Studie zu dieser Spanne gibt es nicht. Gut belegt ist, wie stark Schätzungen danebenliegen können: Bei Lichtman und Kollegen (1992) unterschätzten zehn Menschen, die nach eigener Angabe unter 1.200 Kilokalorien aßen und trotzdem nicht abnahmen, ihre tatsächliche Menge im Schnitt um 47 Prozent. Diesen Fehler zu korrigieren, löst nach unserer Erfahrung mehr Plateaus als jeder andere Schritt.
+Nicht für immer, nur zur Überprüfung: Portionen wiegen, Getränke und Snacks mitzählen, Öl und Nüsse nicht vergessen. Nach unserer Erfahrung schleichen sich so leicht 200 bis 400 Kilokalorien am Tag ein; eine Studie zu dieser Spanne gibt es nicht. Gut belegt ist, wie stark Schätzungen danebenliegen können: Bei Lichtman und Kollegen (1992) unterschätzten zehn Menschen, die nach eigener Angabe unter 1.200 Kilokalorien aßen und trotzdem nicht abnahmen, ihre tatsächliche Menge im Schnitt um 47 Prozent. Diesen Fehler zu korrigieren, löst nach unserer Erfahrung mehr Plateaus als jeder andere Schritt.
 
 #### 2. Alltagsbewegung zurückholen
 
@@ -889,9 +893,9 @@ Schon zwei kurze Nächte senkten in einer kleinen Studie von Spiegel und Kollege
 
 Wenn die Schritte 1 bis 4 stimmen, ist Geduld der nächste Schritt. In der Zeit auf Maßband, Fotos und Wochentrend schauen, nicht auf Tageswerte. Als Erfahrungswert löst sich ein Plateau oft nach zwei bis drei Wochen von selbst, wenn Wasser abgegeben wird; Studien dazu gibt es nicht. In Foren heißt das „Whoosh“.
 
-#### 6. Die Pause: ein bis zwei Wochen auf Erhaltung
+#### 6. Die Pause: zwei Wochen auf Erhaltung
 
-Wenn nach mehreren Monaten Defizit nichts mehr geht, kann eine bewusste Pause sinnvoller sein als ein noch größeres Defizit. In der MATADOR-Studie (Byrne 2018) aßen 51 Männer mit Adipositas entweder durchgehend weniger oder im Wechsel zwei Wochen weniger und zwei Wochen auf Erhaltungskalorien (nicht mehr und nicht weniger). Die Gruppe mit Pausen verlor im Schnitt 12,3 statt 8,0 Kilo Fett, ihr Ruheumsatz sank, bezogen auf die veränderte Körperzusammensetzung, weniger stark, und in den Pausen selbst nahm sie im Schnitt nicht zu. Die Studie war klein und nur mit Männern; ob eine einzelne Pause von ein bis zwei Wochen genauso wirkt, ist offen. Wer sehr viel Gewicht verliert, sollte solche Pausen ohnehin ärztlich begleiten lassen.
+Wenn nach mehreren Monaten Defizit nichts mehr geht, kann eine bewusste Pause sinnvoller sein als ein noch größeres Defizit. In der MATADOR-Studie (Byrne 2018) aßen 51 Männer mit Adipositas entweder durchgehend weniger oder im Wechsel zwei Wochen weniger und zwei Wochen auf Erhaltungskalorien (nicht mehr und nicht weniger). Die Gruppe mit Pausen verlor im Schnitt 12,3 statt 8,0 Kilo Fett, ihr Ruheumsatz sank, bezogen auf die veränderte Körperzusammensetzung, weniger stark, und in den Pausen selbst nahm sie im Schnitt nicht zu. Die Studie war klein und nur mit Männern; ob eine einzelne Pause von zwei Wochen ohne den Wechsel genauso wirkt, ist offen. Wer sehr viel Gewicht verliert, sollte solche Pausen ohnehin ärztlich begleiten lassen.
 
 
 ### Was ein Plateau nicht ist
@@ -926,6 +930,7 @@ Quellen:
 - Watson N. F., Badr M. S., Belenky G., … Tasali E. (2015): Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society. Sleep 38(6) – https://pubmed.ncbi.nlm.nih.gov/26039963/
 - Byrne N. M., Sainsbury A., King N. A., Hills A. P., Wood R. E. (2018): Intermittent energy restriction improves weight loss efficiency in obese men: the MATADOR study. Int J Obes 42(2) – https://pubmed.ncbi.nlm.nih.gov/28925405/
 - Cava E., Yeat N. C., Mittendorfer B. (2017): Preserving Healthy Muscle during Weight Loss. Adv Nutr 8(3) – https://pubmed.ncbi.nlm.nih.gov/28507015/
+- NHS: Underactive thyroid (hypothyroidism) – https://www.nhs.uk/conditions/underactive-thyroid-hypothyroidism/
 
 ---
 
@@ -1110,6 +1115,8 @@ Selfies aus der Hand verzerren: Der Arm ist zu kurz, die Weitwinkellinse macht N
 
 **Häufigster Fehler:** ein Schritt näher oder weiter weg. Ein Schritt verändert die Breite im Bild spürbar. **Lösung:** die Bodenmarkierung oder ein Ghost-Bild des letzten Fotos im Kamerabild, dann stimmt der Abstand automatisch.
 
+Grafik: Aufbau als Faustregel: Kamera fest auf Brust- bis Bauchhöhe, 2 bis 3 Meter Abstand, Standplatz mit Klebeband markiert, immer dieselben drei Winkel.
+
 
 ### 6. Drei feste Winkel
 
@@ -1221,7 +1228,7 @@ Diesen Schritt überspringen viele, und gerade er macht später am meisten Ärge
 
 Sauber gelöst ist das mit einem eigenen Ordner in deinem eigenen Cloud-Speicher (Google Drive, iCloud oder ähnliches) und einer festen Struktur: ein Unterordner pro Aufnahmetyp (Fotos, Waage, Maße, Video), darin ein Ordner pro Monat. Dateinamen mit Datum, bei Fotos mit Winkel. Nach einem Jahr sind das mehrere hundert Dateien; ohne Struktur findest du das Startfoto nicht mehr.
 
-Wer das nicht von Hand pflegen will, nimmt ein Werkzeug, das genau das automatisch macht und die Bilder trotzdem in deinem Speicher lässt statt auf einem fremden Server.
+Wer das nicht von Hand pflegen will, nimmt ein Werkzeug, das genau das automatisch macht und die Bilder trotzdem in deinem Speicher lässt statt auf dem Server eines App-Anbieters.
 
 
 ### Schritt 4: Den Rhythmus festlegen (5 Minuten)
@@ -1284,7 +1291,7 @@ Ein Video-Tagebuch hält in 10 bis 30 Sekunden am Tag fest, was weder Waage noch
 - Es funktioniert auch an Tagen, an denen Fotos nicht gehen. Wer sich unwohl fühlt, will kein Bild von sich, aber 30 Sekunden reden geht fast immer.
 - Eine Frage reicht: „Wie fühle ich mich heute?“ Frontkamera, keine Vorbereitung, kein Schnitt.
 - Den Nutzen merkst du später: Nach Monaten ist die Reihe der Statements das bewegendste Dokument der Reise und an schlechten Tagen der beste Beweis.
-- Kläre den Speicherort vorher. Die Videos sind intimer als jedes Foto und gehören deshalb weder in die Galerie noch auf fremde Server.
+- Kläre den Speicherort vorher. Die Videos sind intimer als jedes Foto und gehören deshalb weder in die Galerie noch auf den Server einer App.
 
 ### Was ein Foto nicht kann
 
@@ -1376,14 +1383,14 @@ Quellen:
 ## Vorher-Nachher-Bilder beim Abnehmen: Warum viele täuschen und wie deine ehrlich werden
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/vorher-nachher-bilder-abnehmen.html
-Veröffentlicht: 2026-11-05 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-11-05 · Aktualisiert: 2026-12-09
 
-Im Netz sehen Vorher-Nachher-Bilder oft aus wie zwei verschiedene Menschen. Manchmal steckt dahinter eine lange, echte Veränderung. Oft liegt ein Teil des Unterschieds aber im Licht, in der Haltung oder in der Uhrzeit. Woran du das erkennst, warum der Blick auf fremde Bilder selten guttut und wie du deine eigene Gegenüberstellung ehrlich anlegst, steht unten. Die Aufnahme selbst ist hier nur kurz beschrieben, ausführlich in den verlinkten Artikeln.
+Viele Vorher-Nachher-Bilder im Netz täuschen, weil ein Teil des Unterschieds im Licht, in der Haltung, im Abstand oder in der Uhrzeit liegt und nicht im Körper. Ehrlich wird deine eigene Gegenüberstellung, wenn beide Fotos unter denselben Bedingungen entstehen und keines bearbeitet ist. Manchmal steckt hinter zwei Bildern, die wie zwei verschiedene Menschen aussehen, trotzdem eine lange, echte Veränderung. Woran du Tricks erkennst, warum der Blick auf fremde Bilder selten guttut und wie du deine eigenen Bilder anlegst, steht unten; die Aufnahme selbst beschreiben die verlinkten Artikel ausführlich.
 
 **Kurz gesagt**
 - Licht von oben, ein eingezogener Bauch, Anspannung, Bräune, ein anderer Kamera-Abstand und Bearbeitung können auf einem Foto mehr verändern als einige Wochen Abnehmen.
 - Ein faires Paar zeigt denselben Ort, dasselbe Licht, dieselbe Kleidung, dieselbe Pose und eine Kamera an derselben Stelle. Fehlt etwas davon, taugt das Paar nicht als Beleg.
-- Fremde Vorher-Nachher-Bilder laden zum Vergleichen ein. Eine Meta-Analyse über 156 Studien verbindet Vergleiche des eigenen Aussehens mit anderen mit größerer Unzufriedenheit mit dem eigenen Körper.
+- Fremde Vorher-Nachher-Bilder laden zum Vergleichen ein. Eine Meta-Analyse über 156 Studien (Myers und Crowther 2009) verbindet Vergleiche des eigenen Aussehens mit anderen mit größerer Unzufriedenheit mit dem eigenen Körper.
 - Dein eigener Vergleich wird ehrlich mit einem Startfoto am ersten Tag, gleichen Bedingungen, Zwischenständen und mindestens vier Wochen Abstand.
 
 ### Warum fremde Vorher-Nachher-Bilder so oft täuschen
@@ -1496,7 +1503,7 @@ Quellen:
 ## Nach wie vielen Wochen sieht man Erfolge beim Abnehmen? Die realistische Zeitleiste
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/wann-sieht-man-erfolge-beim-abnehmen.html
-Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-07
 
 Auf vergleichbaren Fotos zeigt sich ein erster Unterschied erfahrungsgemäß nach drei bis vier Wochen, andere Menschen bemerken ihn meist nach etwa sechs bis acht Wochen. Grundlage ist das vom NHS empfohlene Tempo von 0,5 bis 1 Kilo pro Woche und die Studie von Re und Rule (2016), nach der Betrachter eine Veränderung im Gesicht ab rund 4 Kilo erkennen (bei 1,75 m Körpergröße). Du selbst spürst oft schon nach ein bis zwei Wochen etwas, im Spiegel siehst du es meist später als auf Fotos. Woher diese Zahlen kommen und was du in jeder Phase realistisch erwarten darfst, steht unten Woche für Woche.
 
@@ -1538,7 +1545,7 @@ Wann andere es merken, hat eine überraschend präzise Studie untersucht. Die Ps
 
 Übersetzt in Kilo: Bei 1,75 m Körpergröße entspricht ein BMI-Punkt rund 3 Kilo. Der erste wahrnehmbare Unterschied im Gesicht liegt also bei etwa 4 Kilo, eine Änderung des Gesamteindrucks bei 7 bis 8 Kilo. Bei 0,5 bis 1 kg pro Woche erreichst du die erste Marke rechnerisch nach vier bis acht Wochen. In der Studie lagen die Gesichter direkt zum Vergleich vor; im Alltag, ohne Vorher-Bild daneben, kann es etwas länger dauern. Erfahrungsgemäß fangen in dieser Phase Kolleginnen und Freunde an zu fragen, ob du etwas verändert hast.
 
-Wer größer oder schwerer ist, braucht für denselben BMI-Sprung entsprechend mehr Kilo; die Wochenzahl bleibt grob ähnlich, weil auch der Verbrauch höher ist.
+Wie viele Kilo ein BMI-Punkt sind, hängt nur von der Körpergröße ab: bei 1,60 m rund 2,6 Kilo, bei 1,90 m rund 3,6 Kilo. Bei gleichem Tempo pro Woche brauchst du als größerer Mensch für dieselbe Marke also etwas länger.
 
 
 ### Woche 12: Unübersehbar
@@ -1552,7 +1559,7 @@ Ab hier verändert sich der Charakter der Reise. Das Tempo wird langsamer, Plate
 
 | Zeitraum | Verlust bei 0,5 bis 1 kg/Woche | Was du merkst | Was man sieht |
 |---|---|---|---|
-| Woche 1 bis 2 | 1 bis 2 kg Fett (+ erfahrungsgemäß 1 bis 3 kg Wasser) | Energie, Schlaf, Hosenbund | Nichts, bewusst nicht vergleichen |
+| Woche 1 bis 2 | 1 bis 2 kg (+ erfahrungsgemäß 1 bis 3 kg Wasser) | Energie, Schlaf, Hosenbund | Nichts, bewusst nicht vergleichen |
 | Woche 3 bis 4 | 2 bis 4 kg | Kleidung sitzt anders | Erster Unterschied auf Vergleichsfotos (Erfahrungswert) |
 | Woche 6 bis 8 | 4 bis 8 kg | Kondition, Haltung | Andere bemerken es (ab ~1,3 BMI-Punkten, Re und Rule 2016) |
 | Woche 12 | 6 bis 12 kg | Kleidergröße | Deutlich: Startfoto vs. heute |
@@ -1573,7 +1580,7 @@ Wo es zuerst weggeht, kannst du nicht gezielt steuern. Erfahrungsgemäß sind Ge
 
 **Wie lange dauert es, bis man beim Abnehmen etwas sieht?** Auf vergleichbaren Fotos erfahrungsgemäß nach etwa 3 bis 4 Wochen, im Spiegel meist später, für andere Menschen nach 6 bis 8 Wochen. Grundlage ist ein Tempo von 0,5 bis 1 kg pro Woche, wie es etwa der britische NHS empfiehlt; die Schwelle für andere Menschen stammt aus Re und Rule (2016).
 
-**Wie viel kann man in 4 Wochen abnehmen?** Realistisch und nachhaltig 2 bis 4 kg Fett (NHS-Tempo von 0,5 bis 1 kg pro Woche), in der ersten Woche erfahrungsgemäß zusätzlich 1 bis 3 kg Wasser aus den Glykogenspeichern. Schneller abzunehmen hilft laut Purcell (2014) beim Halten nicht.
+**Wie viel kann man in 4 Wochen abnehmen?** Realistisch und nachhaltig 2 bis 4 kg (NHS-Tempo von 0,5 bis 1 kg pro Woche), in der ersten Woche erfahrungsgemäß zusätzlich 1 bis 3 kg Wasser aus den Glykogenspeichern. Schneller abzunehmen hilft laut Purcell (2014) beim Halten nicht.
 
 **Ab wie viel Kilo sieht man den Unterschied im Gesicht?** Eine Studie von Re und Rule (2016) fand die Wahrnehmungsschwelle bei etwa 1,3 BMI-Punkten, das sind bei 1,75 m Körpergröße rund 4 kg. Damit sich das Urteil über die Attraktivität des Gesichts änderte, brauchte es 2,4 bis 2,6 Punkte, also 7 bis 8 kg.
 
@@ -1594,7 +1601,7 @@ Quellen:
 ## Warum du nach 2 Wochen keinen Unterschied siehst und warum genau jetzt die meisten aufgeben
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/warum-du-nach-2-wochen-keinen-unterschied-siehst.html
-Veröffentlicht: 2026-08-26 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-08-26 · Aktualisiert: 2026-12-07
 
 Nach zwei Wochen sind bei dem Tempo, das der britische NHS empfiehlt (ein halbes bis ein Kilo pro Woche), erst ein bis zwei Kilo weg, verteilt über den ganzen Körper. Andere sehen eine Veränderung im Gesicht laut Re und Rule (2016) erst ab etwa 1,3 BMI-Punkten, bei 1,75 Metern Körpergröße rund vier Kilo. Deshalb ist Woche zwei für viele die schwerste Phase: Die Motivation vom Start ist verbraucht, der Spiegel zeigt nichts, die Waage macht, was sie will. In dieser Woche brechen viele ab, obwohl körperlich längst etwas passiert. Hier geht es darum, warum gerade Woche zwei so schwer ist und was in dieser Phase konkret hilft. Die Zeitleiste der sichtbaren Erfolge ist ein eigenes Thema (die steht hier, Woche 1 bis 12 (https://freimoser.github.io/journey-journal-web/ratgeber/wann-sieht-man-erfolge-beim-abnehmen.html)).
 
@@ -1616,7 +1623,7 @@ Das ist der Moment, in dem Erwartung und Realität am weitesten auseinanderliege
 
 Der Körper reagiert zuerst innen. Glykogenspeicher leeren sich, Wassereinlagerungen verschieben sich, die Verdauung stellt sich um. Viele berichten, dass sie besser schlafen, am Nachmittag mehr Energie haben und der Hosenbund sich minimal anders anfühlt; das ist ein Erfahrungswert. Nichts davon siehst du im Spiegel, aber all das ist Fortschritt und zeigt, dass die Umstellung greift.
 
-Fett dagegen geht langsam. Bei einem Defizit, das 0,5 bis 1 Kilo pro Woche ergibt, sind nach zwei Wochen ein bis zwei Kilo Fett weg, verteilt über den ganzen Körper. Das ist auf keinem Foto und in keinem Spiegel zu erkennen, und es wäre auch bei perfekter Umsetzung nicht zu erkennen. Wer in Woche zwei nichts sieht, macht nichts falsch und liegt genau im Plan.
+Fett dagegen geht langsam. Bei einem Defizit, das 0,5 bis 1 Kilo pro Woche ergibt, sind nach zwei Wochen rechnerisch ein bis zwei Kilo weg, verteilt über den ganzen Körper und anfangs zu einem guten Teil Wasser. Das ist auf keinem Foto und in keinem Spiegel zu erkennen, und es wäre auch bei perfekter Umsetzung nicht zu erkennen. Wer in Woche zwei nichts sieht, macht nichts falsch und liegt genau im Plan.
 
 
 ### Warum der Spiegel dich täuscht
@@ -1656,7 +1663,7 @@ Woche drei ist leichter, weil der Rhythmus trägt. Woche vier bringt den ersten 
 
 ### Häufige Fragen
 
-**Ist es normal, nach zwei Wochen Diät nichts zu sehen?** Ja. Bei einem gesunden Tempo (laut NHS ein halbes bis ein Kilo pro Woche) sind nach zwei Wochen ein bis zwei Kilo Fett weg, verteilt über den ganzen Körper. Das ist weder im Spiegel noch auf Fotos erkennbar.
+**Ist es normal, nach zwei Wochen Diät nichts zu sehen?** Ja. Bei einem gesunden Tempo (laut NHS ein halbes bis ein Kilo pro Woche) sind nach zwei Wochen rechnerisch ein bis zwei Kilo weg, verteilt über den ganzen Körper. Das ist weder im Spiegel noch auf Fotos erkennbar.
 
 **Wann sehe ich die ersten Erfolge beim Abnehmen?** Auf vergleichbaren Fotos als Erfahrungswert nach drei bis vier Wochen, im Alltag (Kleidung, Energie, Schlaf) oft früher. Auf der Waage nur als Wochentrend, nie als Tageswert.
 
@@ -1786,7 +1793,7 @@ Quellen:
 ## Wie viel kann man in 3 Monaten abnehmen? Realistische Zahlen statt Versprechen
 
 URL: https://freimoser.github.io/journey-journal-web/ratgeber/wie-viel-abnehmen-in-3-monaten.html
-Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-06
+Veröffentlicht: 2026-09-30 · Aktualisiert: 2026-12-07
 
 Realistisch sind in drei Monaten sechs bis zwölf Kilo: Der britische NHS empfiehlt ein Tempo von 0,5 bis 1 Kilo pro Woche, und zwölf Wochen in diesem Tempo ergeben genau diese Spanne. Wo du darin landest, hängt von Ausgangsgewicht, Tempo und Alltag ab. „Zehn Kilo in vier Wochen“ verkauft sich besser; warum die ehrliche Spanne nützlicher ist, steht unten.
 
@@ -1796,6 +1803,8 @@ Realistisch sind in drei Monaten sechs bis zwölf Kilo: Der britische NHS empfie
 - Wer schwer startet, verliert mehr, wer leicht startet, weniger. Sinnvoller ist deshalb die relative Größe: rechnerisch 5 bis 10 % des Körpergewichts in drei Monaten. Die US-Leitlinie (Jensen 2013) nennt 5 bis 10 % in sechs Monaten als erstes Ziel, das obere Ende ist in drei Monaten also ehrgeizig.
 - Schon 3 bis 5 % zählen: Hält der Verlust, sinken laut US-Leitlinie (Jensen 2013) Blutzucker und Blutfette messbar, mit mehr Gewichtsverlust verbessern sich auch Blutdruck und Cholesterin.
 - Schneller bringt langfristig keinen Vorteil: In einer Studie von Purcell und Kollegen (2014) kamen nach schneller wie nach langsamer Abnahme innerhalb von knapp drei Jahren gut 70 % des Verlorenen zurück. Sehr schnelles Abnehmen gehört in ärztliche Begleitung.
+
+*Rechner: dein 3-Monats-Korridor (auf der Seite). Der Rechner braucht JavaScript. Die Tabelle im Artikel zeigt dieselben Werte.*
 
 ### Die Rechnung hinter den sechs bis zwölf Kilo
 
@@ -1815,7 +1824,7 @@ Die typische Kurve beschreiben Hall und Kahan so: vorne steil, danach flacher. W
 
 ### Prozent statt Kilo: das Ausgangsgewicht entscheidet
 
-Sechs bis zwölf Kilo bedeuten für jemanden mit 70 Kilo etwas völlig anderes als für jemanden mit 140. Sinnvoller ist die relative Betrachtung: Fünf bis zehn Prozent des Körpergewichts in drei Monaten ist grob die Größenordnung, die sich aus dem NHS-Tempo ergibt. Die US-Leitlinie von Jensen und Kollegen (2013) empfiehlt als erstes Ziel fünf bis zehn Prozent in sechs Monaten; in drei Monaten ist das obere Ende also ehrgeizig. Die untere Marke diente auch in der Studie von Steinberg und Kollegen (2013) als Erfolgskriterium.
+Sechs bis zwölf Kilo bedeuten für jemanden mit 70 Kilo etwas völlig anderes als für jemanden mit 140. Sinnvoller ist die relative Betrachtung: Fünf bis zehn Prozent des Körpergewichts in drei Monaten sind eine relative Marke; bei einem Startgewicht um 120 Kilo deckt sie sich mit dem NHS-Tempo, bei niedrigerem Startgewicht erlaubt das NHS-Tempo rechnerisch mehr. Die US-Leitlinie von Jensen und Kollegen (2013) empfiehlt als erstes Ziel fünf bis zehn Prozent in sechs Monaten; in drei Monaten ist das obere Ende also ehrgeizig. Die untere Marke diente auch in der Studie von Steinberg und Kollegen (2013) als Erfolgskriterium.
 
 | Startgewicht | 5 % in 12 Wochen | 10 % in 12 Wochen | Entspricht pro Woche |
 |---|---|---|---|
@@ -1873,7 +1882,7 @@ Drei Monate sind ein Abschnitt. Wer mehr als zehn Prozent verlieren will, plant 
 
 **Wie viel kann man in 3 Monaten realistisch abnehmen?** Bei 0,5 bis 1 kg pro Woche sechs bis zwölf Kilo, sinnvoller als relative Größe: fünf bis zehn Prozent des Startgewichts. Bei hohem Ausgangsgewicht mehr, bei niedrigem weniger.
 
-**Kann man 10 Kilo in 3 Monaten abnehmen?** Ja, bei einem Startgewicht ab etwa 90 bis 100 kg ist das mit 0,8 kg pro Woche realistisch, also innerhalb des NHS-Tempos. Bei deutlich niedrigerem Startgewicht wären zehn Kilo in drei Monaten zu schnell.
+**Kann man 10 Kilo in 3 Monaten abnehmen?** Ja, bei einem Startgewicht ab etwa 90 bis 100 kg ist das mit 0,8 kg pro Woche realistisch, also innerhalb des NHS-Tempos. Bei deutlich niedrigerem Startgewicht liegt das zwar noch im NHS-Tempo, zehn Kilo wären dann aber mehr als zehn Prozent des Körpergewichts und damit mehr, als die Leitlinie von Jensen und Kollegen (2013) als erstes Ziel für sechs Monate nennt.
 
 **Wie viel Kilo pro Woche sind gesund?** 0,5 bis 1 kg (Empfehlung u. a. des NHS, der dieses Tempo sicher und nachhaltig nennt). Nach der Faustregel von rund 7.700 Kilokalorien pro Kilo entspricht das einem Defizit von gut 500 bis 1.000 Kilokalorien am Tag.
 
