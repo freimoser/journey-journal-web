@@ -1,6 +1,6 @@
 # Journey Journal
 
-> Privates Transformations-Tagebuch (Android-App, kommt bald): Foto- und Video-Check-ins mit Silhouetten-/Ghost-Overlay, automatisch gesichert im eigenen Google Drive – nie in der Handy-Galerie, kein eigener Server. Deutscher Ratgeber zu Progress-Fotos, Fortschrittsmessung, Motivation und Datenschutz bei Körperfotos.
+> Privates Foto- und Video-Tagebuch (Android-App, kommt bald) für Abnehmen, Muskelaufbau, Haare, Haut und das Wachsen eines Babys: über 60 Vorlagen mit Rahmen und Schatten der letzten Aufnahme, Aufnahme-Assistent mit Ansagen und Körper-Prüfung auf dem Gerät, Journey-Videos (Seite an Seite, Zeitraffer, Damals & Heute; Hochformat 9:16 oder Querformat 16:9 mit Gewichts-Kurve), Gewicht und Maße als Kurve. Aufnahmen nie in der Handy-Galerie und auf keinem Server des Anbieters, gesichert im eigenen Google Drive oder nur auf dem Gerät. Deutscher Ratgeber zu Progress-Fotos, Fortschrittsmessung, Motivation und Datenschutz bei Körperfotos.
 
 ## Ratgeber
 - [Progress-Fotos: Der komplette Guide zu Aufnahme, Rhythmus, Vergleich und Speicherung](https://freimoser.github.io/journey-journal-web/ratgeber/progress-fotos-der-komplette-guide.html)
@@ -21,6 +21,11 @@
 - [Körperfett messen: Waage, Caliper, DEXA, Formel oder Foto? Was wirklich taugt](https://freimoser.github.io/journey-journal-web/ratgeber/koerperfett-messen-methoden-vergleich.html)
 - [Abnehmen im Gesicht: Ab wann man es sieht und warum es gezielt nicht geht](https://freimoser.github.io/journey-journal-web/ratgeber/abnehmen-im-gesicht-wann-sieht-man-es.html)
 - [Vorher-Nachher-Bilder beim Abnehmen: Warum viele täuschen und wie deine ehrlich werden](https://freimoser.github.io/journey-journal-web/ratgeber/vorher-nachher-bilder-abnehmen.html)
+- [Baby-Monatsfotos: Ideen, Anleitung und wo die Bilder sicher liegen](https://freimoser.github.io/journey-journal-web/ratgeber/baby-monatsfotos-ideen-anleitung.html)
+- [Vorher-Nachher-Video erstellen: Aus deinen Fotos ein Reel, TikTok oder YouTube-Video](https://freimoser.github.io/journey-journal-web/ratgeber/vorher-nachher-video-erstellen.html)
+- [Muskelaufbau vorher/nachher: Was nach 3 Monaten realistisch sichtbar ist](https://freimoser.github.io/journey-journal-web/ratgeber/muskelaufbau-vorher-nachher-3-monate.html)
+- [Haarausfall dokumentieren: Scheitel und Haaransatz vergleichbar fotografieren](https://freimoser.github.io/journey-journal-web/ratgeber/haarausfall-dokumentieren-fotos.html)
+- [Akne vorher/nachher: So hältst du dein Hautbild ehrlich fest](https://freimoser.github.io/journey-journal-web/ratgeber/akne-hautbild-fotografieren-verlauf.html)
 
 ## Über das Projekt
 - [Über uns](https://freimoser.github.io/journey-journal-web/ueber-uns.html)

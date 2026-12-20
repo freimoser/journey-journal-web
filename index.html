@@ -6,7 +6,7 @@
 <meta name="msvalidate.01" content="E1F30DEB311AAF5458907DB431B481AC" />
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Journey Journal – Dein privates Transformations-Tagebuch</title>
-<meta name="description" content="Journey Journal, bald für Android: tägliche Foto- und Video-Check-ins für deine Transformation, gesichert in deinem Google Drive, nie in der Galerie.">
+<meta name="description" content="Journey Journal, bald für Android: Fotos und Videos deiner Veränderung, ob Abnehmen, Muskeln, Haare, Haut oder Baby. Privat in deinem Google Drive.">
 <link rel="icon" href="assets/favicon-96.png" sizes="96x96" type="image/png"><link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <meta name="theme-color" content="#fbf9f8">
@@ -15,7 +15,7 @@
 <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://freimoser.github.io/journey-journal-web/">
 <meta property="og:title" content="Journey Journal – Dein privates Transformations-Tagebuch">
-<meta property="og:description" content="Foto- und Video-Check-ins für deine Körper-Transformation, automatisch gesichert in deinem eigenen Google Drive. Kommt bald für Android.">
+<meta property="og:description" content="Vergleichbare Fotos und Videos deiner Veränderung, als Journey-Video zusammengeschnitten und gesichert in deinem eigenen Google Drive. Kommt bald für Android.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://freimoser.github.io/journey-journal-web/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -29,7 +29,8 @@
   "name": "Journey Journal",
   "operatingSystem": "Android",
   "applicationCategory": "HealthApplication",
-  "description": "Privates Transformations-Tagebuch: Foto- und Video-Check-ins, gesichert im eigenen Google Drive. Noch nicht veröffentlicht, kommt bald für Android.",
+  "description": "Privates Foto- und Video-Tagebuch für Abnehmen, Muskelaufbau, Haare, Haut und das Wachsen eines Babys: über 60 Vorlagen, Aufnahme-Assistent, Journey-Videos und Gewicht und Maße als Kurve, gesichert im eigenen Google Drive. Noch nicht veröffentlicht, kommt bald für Android.",
+  "featureList": ["Fünf Arten: Abnehmen, Muskelaufbau & Form, Haare, Haut, Baby", "Über 60 Foto- und Video-Vorlagen mit Rahmen und Schatten der letzten Aufnahme", "Aufnahme-Assistent mit Ansagen, Countdown und Körper-Prüfung auf dem Gerät", "Journey-Videos: Seite an Seite, Zeitraffer, Damals & Heute, im Hochformat 9:16 oder Querformat 16:9", "Gewicht und Maße als ruhige Kurve", "Backup ins eigene Google Drive oder nur auf dem Gerät", "Aufnahmen nie in der Handy-Galerie"],
   "url": "https://freimoser.github.io/journey-journal-web/",
   "publisher": {"@id": "https://freimoser.github.io/journey-journal-web/#org"},
   "screenshot": ["https://freimoser.github.io/journey-journal-web/assets/screen-welcome.png", "https://freimoser.github.io/journey-journal-web/assets/screen-home.png", "https://freimoser.github.io/journey-journal-web/assets/screen-inspiration.png", "https://freimoser.github.io/journey-journal-web/assets/screen-drive.png"]
@@ -39,7 +40,7 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-    {"@type": "Organization", "@id": "https://freimoser.github.io/journey-journal-web/#org", "name": "Journey Journal", "url": "https://freimoser.github.io/journey-journal-web/", "logo": {"@type": "ImageObject", "url": "https://freimoser.github.io/journey-journal-web/assets/logo.png", "width": 256, "height": 256}, "email": "kontakt@freimoser.de", "description": "Android-App und Ratgeber zum Dokumentieren einer Körper-Transformation mit Foto- und Video-Check-ins, gesichert im eigenen Google Drive."},
+    {"@type": "Organization", "@id": "https://freimoser.github.io/journey-journal-web/#org", "name": "Journey Journal", "url": "https://freimoser.github.io/journey-journal-web/", "logo": {"@type": "ImageObject", "url": "https://freimoser.github.io/journey-journal-web/assets/logo.png", "width": 256, "height": 256}, "email": "kontakt@freimoser.de", "description": "Android-App und Ratgeber zum Dokumentieren einer Veränderung (Abnehmen, Muskelaufbau, Haare, Haut, Baby) mit vergleichbaren Fotos und Videos, gesichert im eigenen Google Drive."},
     {"@type": "WebSite", "@id": "https://freimoser.github.io/journey-journal-web/#website", "url": "https://freimoser.github.io/journey-journal-web/", "name": "Journey Journal", "inLanguage": "de", "publisher": {"@id": "https://freimoser.github.io/journey-journal-web/#org"}}
   ]
 }
@@ -130,6 +131,7 @@
     letter-spacing: -0.02em; text-align: center; }
   .privacy { background: var(--card); border: 1px solid var(--outline);
     border-radius: 32px; padding: 48px 32px; text-align: center; margin: 48px 0; }
+  .lead { max-width: 620px; margin: 14px auto 0; text-align: center; color: var(--ink-soft); }
   .privacy p { max-width: 620px; margin: 16px auto 0; color: var(--ink-soft); }
   footer { text-align: center; padding: 40px 0 56px; color: var(--ink-soft);
     font-size: 13px; }
@@ -151,20 +153,59 @@
   <section class="hero">
     <span class="badge">🔒 Deine Daten. Dein Google Drive.</span>
     <h1>Deine Transformation.<br><em>Dein</em> Tagebuch.</h1>
-    <p>Journey Journal ist eine Android-App (kommt bald), mit der du deine Körper-Transformation
-      festhältst: beim Abnehmen, beim Muskelaufbau oder bei Haut und Haaren. Sie erinnert
-      dich an tägliche Foto- und Video-Check-ins, hilft mit Vorlagen und Ausrichtungshilfe
-      beim immer gleichen Bild und sichert alles automatisch in deinem eigenen Google Drive.
-      Die Aufnahmen landen nie in der Handy-Galerie und auf keinem Server von uns.</p>
+    <p>Journey Journal ist eine Android-App (kommt bald), mit der du festhältst, wie du dich
+      veränderst: beim Abnehmen, beim Muskelaufbau, bei Haaren und Haut oder während dein Baby
+      wächst. Vorlagen, der Schatten deiner letzten Aufnahme und ein Aufnahme-Assistent sorgen
+      für immer gleiche Bilder, und aus ihnen schneidet die App Videos deiner Journey. Deine
+      Aufnahmen kommen nie in die Handy-Galerie und auf keinen Server von uns. Gesichert
+      werden sie in deinem eigenen Google Drive, oder sie bleiben nur auf dem Handy.</p>
     <a class="cta" href="mailto:kontakt@freimoser.de?subject=Bescheid%20geben%3A%20App-Start&amp;body=Bitte%20sag%20mir%20Bescheid%2C%20wenn%20die%20App%20im%20Play%20Store%20ist.">🌱 Sag mir Bescheid, wenn sie da ist</a>
     <span class="soon">Kommt bald für Android. Eine kurze Mail genügt, wir melden uns einmal zum Start.</span>
   </section>
 
   <section class="shots" aria-label="App-Screenshots">
     <picture><source type="image/webp" srcset="assets/screen-welcome.webp 1x, assets/screen-welcome-2x.webp 2x"><img src="assets/screen-welcome.png" alt="Willkommen-Screen der App" width="360" height="800" loading="lazy" decoding="async"></picture>
-    <picture><source type="image/webp" srcset="assets/screen-home.webp 1x, assets/screen-home-2x.webp 2x"><img src="assets/screen-home.png" alt="Home mit anstehenden Check-ins: Tägliches Selfie und 3-Winkel-Foto" width="360" height="800" loading="lazy" decoding="async"></picture>
+    <picture><source type="image/webp" srcset="assets/screen-home.webp 1x, assets/screen-home-2x.webp 2x"><img src="assets/screen-home.png" alt="Startseite der App mit anstehenden Aufnahmen: Tägliches Selfie und 3-Winkel-Foto" width="360" height="800" loading="lazy" decoding="async"></picture>
     <picture><source type="image/webp" srcset="assets/screen-inspiration.webp 1x, assets/screen-inspiration-2x.webp 2x"><img src="assets/screen-inspiration.png" alt="Vorlagen-Bibliothek mit Beispielbildern" width="360" height="800" loading="lazy" decoding="async"></picture>
     <picture><source type="image/webp" srcset="assets/screen-drive.webp 1x, assets/screen-drive-2x.webp 2x"><img src="assets/screen-drive.png" alt="Google-Drive-Ordner im Onboarding" width="360" height="800" loading="lazy" decoding="async"></picture>
+  </section>
+
+  <section class="features" id="arten" aria-labelledby="arten-h">
+    <h2 id="arten-h">Was willst du festhalten?</h2>
+    <p class="lead">Du wählst eine oder mehrere Arten. Jede bringt passende Vorlagen, einen eigenen
+      Rhythmus und einen eigenen Ordner im Backup mit.</p>
+    <div class="grid">
+      <div class="feature">
+        <div class="icon">⚖️</div>
+        <h3><a href="ratgeber/fortschritt-messen-waage-massband-fotos-video.html">Abnehmen</a></h3>
+        <p>Tägliches Selfie, 3- und 4-Winkel-Foto, Waage-Foto, Hosen-Test und Video-Statement.
+          Dazu Gewicht und sechs Maße als ruhige Kurve. Damals &amp; Heute öffnet nach 21 Tagen.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">💪</div>
+        <h3><a href="ratgeber/muskelaufbau-vorher-nachher-3-monate.html">Muskelaufbau &amp; Form</a></h3>
+        <p>Posen-Serie von vorn, seitlich und hinten, Oberarm angespannt, Haltung und Po-Profil.
+          Zehn Gym-Vorlagen filmen dich an Geräten vom Laufband bis zur Beinpresse.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">💇</div>
+        <h3><a href="ratgeber/haarausfall-dokumentieren-fotos.html">Haare</a></h3>
+        <p>Scheitel von oben, Haaransatz vorn und Länge von hinten, immer im gleichen Ausschnitt.
+          Der Vergleich öffnet erst nach 60 Tagen, weil Haare langsam wachsen.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">✨</div>
+        <h3><a href="ratgeber/akne-hautbild-fotografieren-verlauf.html">Haut</a></h3>
+        <p>Gesicht von vorn und von beiden Seiten, eine Nahaufnahme und deine Pflege-Routine als
+          kurzes Video. Mit Rahmen und gleichem Abstand bleibt das Hautbild vergleichbar.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">👶</div>
+        <h3><a href="ratgeber/baby-monatsfotos-ideen-anleitung.html">Baby</a></h3>
+        <p>Tagesfoto von oben, Monatsfoto mit Zahl, Händchen und Füßchen. Gewicht, Größe und
+          Kopfumfang trägst du als Tagebuch ein, ohne Bewertung und ohne Normkurven.</p>
+      </div>
+    </div>
   </section>
 
   <section class="features" id="features">
@@ -172,41 +213,64 @@
     <div class="grid">
       <div class="feature">
         <div class="icon">🔔</div>
-        <h3>Erinnert dich zuverlässig</h3>
-        <p>Jeden Abend eine sanfte Erinnerung. Ein Tipp, und die Kamera ist
-          offen, mit der richtigen Vorlage.</p>
+        <h3>Erinnert dich, wenn etwas ansteht</h3>
+        <p>„Heute“ zeigt, welche Aufnahmen dran sind, und abends kommt eine sanfte Erinnerung.
+          Jede Vorlage hat einen empfohlenen Rhythmus, den du ändern oder pausieren kannst.
+          Ohne Streak und ohne schlechtes Gewissen.</p>
       </div>
       <div class="feature">
         <div class="icon">📐</div>
         <h3><a href="ratgeber/drei-winkel-methode.html">Immer vergleichbar</a></h3>
-        <p>Silhouetten-Overlay und Ghost-Bild deiner letzten Aufnahme: Auch
-          nach 18 Monaten passen deine Fotos noch übereinander.</p>
+        <p>Ein Rahmen für Pose und Abstand, dazu der Schatten deiner letzten Aufnahme in der
+          Kamera: Auch nach 18 Monaten passen deine Fotos noch übereinander.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🗣️</div>
+        <h3>Aufnahme-Assistent</h3>
+        <p>Handy hinstellen, zurücktreten: Der Assistent sagt an, wo du stehen sollst, zählt
+          herunter und prüft vorher, ob du ganz im Bild bist. Die Prüfung läuft auf dem Handy,
+          kein Bild verlässt das Gerät. Danach kontrollierst du jedes Foto.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🎬</div>
+        <h3><a href="ratgeber/vorher-nachher-video-erstellen.html">Deine Journey als Video</a></h3>
+        <p>Aus deinen Fotos entstehen Videos: Seite an Seite, Zeitraffer oder Damals &amp; Heute,
+          vorwärts oder rückwärts. Hochformat 9:16 für Reels oder Querformat 16:9 mit
+          Gewichts-Kurve. Sie wachsen mit jedem Foto mit und entstehen auf dem Handy.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">📈</div>
+        <h3><a href="ratgeber/wie-oft-wiegen-beim-abnehmen.html">Gewicht &amp; Maße</a></h3>
+        <p>Werte eintragen, eine ruhige Kurve mit Wochenschnitt sehen und dein Ziel als Linie.
+          Das Widget „Dein Fortschritt“ zeigt die Veränderung seit dem Start, dein aktuelles
+          Gewicht aber nie.</p>
+      </div>
+      <div class="feature">
+        <div class="icon">🌱</div>
+        <h3><a href="ratgeber/warum-du-nach-2-wochen-keinen-unterschied-siehst.html">Ehrlicher Vergleich</a></h3>
+        <p>Sichtbare Veränderung braucht Zeit. Deshalb öffnet Damals &amp; Heute erst, wenn ein
+          Unterschied zu sehen sein kann, und bis dahin zählt die App die Tage herunter,
+          statt dich mit Tages-Rauschen zu demotivieren.</p>
       </div>
       <div class="feature">
         <div class="icon">☁️</div>
         <h3>Backup in DEINEM Drive</h3>
-        <p>Jede Aufnahme landet automatisch strukturiert in deinem eigenen
-          Google Drive, mit einem Ordner pro Check-in-Typ und Monat.</p>
+        <p>Jede Aufnahme wird automatisch in deinem eigenen Google Drive gesichert, sortiert nach
+          Art, Vorlage und Monat. „Gesichert ✓“ zeigt, dass nichts verloren geht. Neues Handy?
+          Anmelden, und dein Verlauf ist wieder da.</p>
       </div>
       <div class="feature">
         <div class="icon">🙈</div>
         <h3><a href="ratgeber/koerperfotos-datenschutz-wem-gehoeren-sie.html">Nie in der Galerie</a></h3>
-        <p>Deine Aufnahmen erscheinen niemals in der Handy-Galerie. Zeig
-          anderen Fotos, ohne an dein Tagebuch zu denken.</p>
+        <p>Deine Aufnahmen erscheinen nie in der Handy-Galerie. Auf Wunsch zeigt der App-Wechsler
+          keine Vorschau, und Bildschirmfotos der App sind gesperrt.</p>
       </div>
       <div class="feature">
         <div class="icon">💡</div>
-        <h3>Vorlagen-Bibliothek</h3>
-        <p>Kuratierte Video-Vorlagen zum Nachmachen: Selfie, 3-Winkel-Shoot,
-          Video-Statement, Waage, jeweils mit Anleitung und empfohlenem Rhythmus.</p>
-      </div>
-      <div class="feature">
-        <div class="icon">🌱</div>
-        <h3><a href="ratgeber/warum-du-nach-2-wochen-keinen-unterschied-siehst.html">Ehrlicher Fortschritt</a></h3>
-        <p>Sichtbare Veränderung braucht erfahrungsgemäß 3 bis 4 Wochen. Die App sagt dir das
-          ehrlich, statt dich mit Tages-Rauschen zu demotivieren. Auf Wunsch zeigt
-          dir ein Android-Widget auf dem Startbildschirm deine Kurve und die Veränderung
-          seit dem Start, dein aktuelles Gewicht aber nie.</p>
+        <h3>Vorlagen und Video-Ideen</h3>
+        <p>Über 60 Vorlagen nach Themen wie Körper, Alltag, Tagebuch und Gym, jede mit Anleitung.
+          Dazu Video-Ideen mit Drehbuch Szene für Szene. Fotos, die du vor der App gemacht
+          hast, fügst du einfach hinzu.</p>
       </div>
     </div>
   </section>
@@ -219,6 +283,8 @@
       <li><a class="item" href="ratgeber/wie-viel-abnehmen-in-3-monaten.html"><strong>Wie viel abnehmen in 3 Monaten?</strong><span>6 bis 12 kg sind realistisch. Die Rechnung dahinter, warum Woche 1 täuscht und was 5 % bedeuten.</span></a></li>
       <li><a class="item" href="ratgeber/plateau-beim-abnehmen.html"><strong>Plateau beim Abnehmen</strong><span>Warum die Waage stehen bleibt, was der Körper dabei tut und 6 Schritte, die es lösen.</span></a></li>
       <li><a class="item" href="ratgeber/wann-sieht-man-erfolge-beim-abnehmen.html"><strong>Wann sieht man Erfolge beim Abnehmen?</strong><span>Die realistische Zeitleiste von Woche 1 bis 12, mit Zahlen aus Studien.</span></a></li>
+      <li><a class="item" href="ratgeber/vorher-nachher-video-erstellen.html"><strong>Vorher-Nachher-Video erstellen</strong><span>Seite an Seite, Zeitraffer oder Damals &amp; Heute: Tempo, Formate für Reels und YouTube, was vor dem Posten zu prüfen ist.</span></a></li>
+      <li><a class="item" href="ratgeber/baby-monatsfotos-ideen-anleitung.html"><strong>Baby-Monatsfotos</strong><span>Ideen, eine Anleitung für vergleichbare Bilder, Sicherheit beim Fotografieren und wo die Fotos sicher liegen.</span></a></li>
       <li><a class="item" href="ratgeber/progress-fotos-richtig-machen.html"><strong>Progress-Fotos richtig machen</strong><span>Die 7 Regeln für Bilder, die du nach 12 Monaten noch fair vergleichen kannst.</span></a></li>
     </ul>
     <a class="more" href="ratgeber/progress-fotos-der-komplette-guide.html">Zum kompletten Progress-Foto-Guide →</a> &nbsp;·&nbsp; <a class="more" href="ratgeber/">Alle Artikel →</a>
@@ -227,10 +293,11 @@
   <section class="privacy">
     <h2>Dein Tagebuch gehört nur dir.</h2>
     <p>Journey Journal speichert deine Aufnahmen ausschließlich im privaten
-      App-Speicher deines Handys und in deinem eigenen Google Drive
+      App-Speicher deines Handys und, wenn du willst, in deinem eigenen Google Drive
       (<code>drive.file</code>-Zugriff: die App sieht nur Dateien, die sie
-      selbst angelegt hat). Kein eigener Server, kein Zwischenspeichern,
-      kein Zugriff durch andere.</p>
+      selbst angelegt hat). Fotos und Videos gehen auf keinen Server von uns,
+      Videos und Körper-Prüfung entstehen auf dem Handy. Die App läuft auch
+      ganz ohne Konto, nur auf diesem Gerät.</p>
     <a class="cta secondary" href="kontakt.html">Kontakt</a>
   </section>
 </main>
