@@ -78,6 +78,7 @@ figcaption,.klein{font-size:14px;color:var(--ink-soft);margin-top:10px}
 
 /* Grüne Fläche */
 .flaeche{background:var(--mist);border-radius:36px;padding:clamp(28px,5vw,64px)}
+section>h2+p:not(.sub){margin-top:14px;color:var(--ink-soft);max-width:68ch}
 .fakten{margin-top:28px;display:grid;gap:0}
 .fakten>div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:8px 32px;padding:16px 0;border-top:1px solid var(--outline)}
 .fakten dt{font-weight:600}.fakten dd{color:var(--ink-soft)}
